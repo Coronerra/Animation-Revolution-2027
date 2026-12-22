@@ -1,0 +1,24 @@
+AR27 (Animation Revolution 2027)
+Copyright 2026 Coronerra and the AR27 team
+
+AR27 was designed by Coronerra: the original AR27, the first pipeline from a
+video to videogame animation.
+
+Do what you like with AR27: use it, change it, share it, build on it. If you
+share it or something built on it, keep this notice (Apache License 2.0,
+section 4). Please put your own names first in your credits, and keep
+Coronerra at the very bottom.
+
+What you make WITH AR27 (animations, scenes, mods) is yours. It needs no
+credit and no notice.
+
+This licence covers AR27's own code. Parts by others keep their own licences:
+  AR27/meta/                      Meta's SAM 3D Body and SAM 3.1 (SAM License)
+                                  and DINOv3 (DINOv3 License); see the licence
+                                  file in each folder
+  Games/Skyrim SE/tools/serde-hkx/  hkxc by SARDONYX (Apache 2.0 or MIT); see
+                                  LICENSES.toml there
+AR27 also learned file formats from other people's projects. No code of theirs
+is in it. Who they are, and their licences, is in CREDITS.md in each game's
+folder and in the plugins' folders. Please keep those files too.
+AI models are downloaded from their makers, under their makers' licences.
