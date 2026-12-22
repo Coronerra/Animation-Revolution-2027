@@ -27,6 +27,8 @@
   <img src="assets/features_nvidia_vs_amd.png" alt="AR27: what it does on NVIDIA and AMD graphics cards" width="100%">
 </p>
 
+> **Comments, concerns, requests & support:** Please direct all comments, concerns, requests, bug reports, and questions to the **SkyrimNet Discord** in the **Animation Revolution** section — I don't check anywhere else.
+
 ---
 
 > **For adults only.** AR27 can be used for adult scenes. Only use videos of adults, and only videos you may use.
@@ -115,7 +117,7 @@ On AMD cards the GPU and VRAM meters in the top bar show "not available". That i
 
 ## Something wrong?
 
-[Open an issue](https://github.com/Coronerra/Animation-Revolution-2027/issues). Say which game, which tab, what you did and what AR27 said. If the install stopped, add `install_log.txt` from your AR27 folder. Look through it first, and remove anything you don't want to share.
+Post in the **SkyrimNet Discord** in the **Animation Revolution** section (I don't check GitHub Issues or anywhere else). Say which game, which tab, what you did and what AR27 said. If the install stopped, add `install_log.txt` from your AR27 folder. Look through it first, and remove anything you don't want to share.
 
 ## Credits
 
