@@ -13,14 +13,14 @@
 
 <p align="center">
   <a href="https://github.com/Coronerra/Animation-Revolution-2027/releases"><img alt="Download" src="https://img.shields.io/badge/Download-latest%20release-2ea44f"></a>
-  <a href="https://github.com/Coronerra/Animation-Revolution-2027/releases/tag/0.0.1"><img alt="Version 0.0.1" src="https://img.shields.io/badge/version-0.0.1-blue"></a>
+  <a href="https://github.com/Coronerra/Animation-Revolution-2027/releases/tag/0.1.0"><img alt="Version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-blue"></a>
   <img alt="Windows 10 / 11, 64-bit" src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-0078D6?logo=windows&logoColor=white">
   <img alt="NVIDIA and AMD graphics cards" src="https://img.shields.io/badge/GPU-NVIDIA%20%7C%20AMD-76b900">
   <a href="LICENSE"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/License-Apache%202.0-lightgrey"></a>
 </p>
 
 <p align="center">
-  <b>Games:</b> Skyrim Special Edition &nbsp;·&nbsp; Cyberpunk 2077 &nbsp;·&nbsp; Crimson Desert
+  <b>Games:</b> Skyrim Special Edition &nbsp;·&nbsp; Cyberpunk 2077 &nbsp;·&nbsp; Crimson Desert &nbsp;·&nbsp; Conan Exiles &nbsp;·&nbsp; The Witcher 3 Remastered
 </p>
 
 <p align="center">
@@ -37,20 +37,22 @@
 
 AR27 (Animation Revolution 2027) turns a video into animation for your game. You give it a video, AR27 tracks the people in it with AI body tracking, and the result is saved as a scene. In the Studio you watch the motion on your game's own characters and fix anything by hand. Then AR27 saves a mod you install like any other mod.
 
-- **Track once, use it in every game.** A tracked video is saved as a scene that belongs to no game (an `.ar27scene` file in `AR27\My scenes`). Every game AR27 supports can open it, so one good tracking can become the same animation in Skyrim SE, Cyberpunk 2077 and Crimson Desert without tracking again. Games added later open your old scenes too.
+- **Track once, use it in every game.** A tracked video is saved as a scene that belongs to no game (an `.ar27scene` file in `AR27\My scenes`). Every game AR27 supports can open it, so one good tracking can become the same animation in Skyrim SE, Cyberpunk 2077, Crimson Desert, Conan Exiles and The Witcher 3 Remastered without tracking again. Games added later open your old scenes too.
 - **The tracking gives you a good base. You finish it by eye.** Every body is different, so the Studio is where you make it fit yours.
 - **No game files are bundled.** AR27 comes without any game: each game is its own download, so you only get the ones you play.
 
 ## Highlights
 
 - **Video to animation.** Track one person, or several people in one video (two in Skyrim SE, up to four in Cyberpunk 2077 and Crimson Desert), with hands and fingers, and faces if you tick "Also track the faces".
-- **Camera angles (Skyrim SE).** Put 2 to 5 videos of the same moment, filmed from different angles, together into one scene.
+- **Camera angles.** Put 2 to 5 videos of the same moment, filmed from different angles, together into one scene. This is in Skyrim SE, Cyberpunk 2077, Crimson Desert, Conan Exiles and The Witcher 3. Conan takes one person; the others one or two.
 - **Automatic fixes.** Level body, foot lock, hands out of the head, smoothing and toe bend are applied for you.
 - **Studio.** A 3D view of your game's own characters. Trim with *Start here*, *End here* and *All of it*; pose bones by hand with pose keys, time ranges and undo / redo; hold the first or last pose, breathe while held, and ease the end back into the start for a loop.
 - **Edit animation.** Open an animation you already have, join animations before or after it, or start a new one by hand and pose it in the Studio.
 - **Convert between games.** *Save as a scene for every game* turns an animation you made (or whose maker allows it) into a scene every game can open.
 - **Transitions.** Make the move between two animations from a video, or, on NVIDIA cards, with the optional MotionBricks model.
 - **Blender export.** Export animations as `.glb` for Blender.
+- **Face Studio.** For every game: the whole face, each of the ten expressions, expressions for a while, a face made by hand, ready-made expressions, Screen Archer Menu presets, one face for every game, and tracking the face from its video.
+- **Saved mod lists.** A mod saved from a Movement or MCO attacks list keeps its list beside it, so you can open it again, add more, or put several mods together.
 
 ## Supported games and plugins
 
@@ -58,9 +60,11 @@ AR27 (Animation Revolution 2027) turns a video into animation for your game. You
 |---|---|---|
 | **Skyrim SE** | OStim scenes and packs (Pack builder), OAR mods, plain replacers, MCO attacks, Movement replacers, Blender export | Animation Injector, Beast Form (OStim Beast Form: werewolf, Vampire Lord), SexLab (SexLab P+ and the older SexLab with SL Animation Loader) |
 | **Cyberpunk 2077** | Scene mods for one to four people, pose packs (Appearance Menu Mod, World Builder), walk / move replacers, animation replacers, Blender export | NightCityNet |
-| **Crimson Desert** | Animation replacers for Kliff or Damiane, walk / run replacers with their starts and stops, F.A.P.S scenes for one to four people, Transitions, Edit animation and joins, Blender export | none yet |
+| **Crimson Desert** | Animation replacers for Kliff or Damiane, walk / run replacers with their starts and stops, Movement (Kliff and Damiane walk and run, every direction, in one mod), F.A.P.S scenes for one to four people, F.A.P.S joins (Starts where this ends, Ends where this starts), Transitions, Edit animation and joins, Blender export | none yet |
+| **Conan Exiles** | Replace with the face, Dev Kit cooking, Edit animation, Movement, Emotes (up to 60 in one mod), Transitions | none yet |
+| **The Witcher 3 Remastered** | Replace, Movement, Transitions, Edit animation, Photo Mode poses and expressions for one to five people, and the shared Photo Mode mod | none yet |
 
-**New in 0.0.1 and not tried in the game yet:** the SexLab plugin, the NightCityNet plugin, and everything for Crimson Desert. If you try them, please tell us how it went.
+**New and not tried in the game yet:** the SexLab plugin, the NightCityNet plugin, and everything for Crimson Desert. For Conan Exiles, Replace with the face works in the game; Emotes, Movement, Transitions and the six newer face expressions have not been tried in the game yet. For The Witcher 3 Remastered, Photo Mode packs work in the game; Replace, Movement, Transitions and Edit animation have not been tried in the game yet. If you try them, please tell us how it went.
 
 ## Download and install
 
@@ -68,23 +72,43 @@ Get the files from the [**Releases**](https://github.com/Coronerra/Animation-Rev
 
 | File | What it is | Where it goes |
 |---|---|---|
-| `1_AR27_Core_0.0.1.zip` | The program and its installer. Everyone needs this. | Unzip to a short folder such as `D:\AR27` and double-click `install.bat` |
-| `2_AR27_Skyrim_SE_0.0.1.zip` | Skyrim Special Edition | The `Skyrim SE` folder goes into `AR27\Games` |
-| `3_AR27_Skyrim_SE_Plugin_Animation_Injector_1.0.0.zip` | Skyrim plugin: mods for Animation Injector | `AR27\Games\Skyrim SE\Plugins` |
-| `4_AR27_Skyrim_SE_Plugin_Beast_Form_1.0.0.zip` | Skyrim plugin: scenes for OStim Beast Form | `AR27\Games\Skyrim SE\Plugins` |
-| `5_AR27_Skyrim_SE_Plugin_SexLab_1.0.0.zip` | Skyrim plugin: scenes for SexLab | `AR27\Games\Skyrim SE\Plugins` |
-| `6_AR27_Cyberpunk_2077_0.0.1.zip` | Cyberpunk 2077 | The `Cyberpunk 2077` folder goes into `AR27\Games` |
-| `7_AR27_Cyberpunk_2077_Plugin_NightCityNet_1.0.0.zip` | Cyberpunk plugin: scenes for NightCityNet | `AR27\Games\Cyberpunk 2077\Plugins` |
-| `8_AR27_Crimson_Desert_0.0.1.zip` | Crimson Desert | The `Crimson Desert` folder goes into `AR27\Games` |
-| `9_AR27_Source_Code_0.0.1.zip` | The source code of everything above. Only for reading or building on AR27; to use it, take the zips above. | Unzip anywhere |
+| `1_AR27_Core_0.1.0.zip` | The program and its installer. Everyone needs this. | Unzip to a short folder such as `D:\AR27` and double-click `install.bat` |
+| `2_AR27_Skyrim_SE_0.1.0.zip` | Skyrim Special Edition | The `Skyrim SE` folder goes into `AR27\Games` |
+| `3_AR27_Skyrim_SE_Plugin_Animation_Injector_0.1.0.zip` | Skyrim plugin: mods for Animation Injector | `AR27\Games\Skyrim SE\Plugins` |
+| `4_AR27_Skyrim_SE_Plugin_Beast_Form_0.1.0.zip` | Skyrim plugin: scenes for OStim Beast Form | `AR27\Games\Skyrim SE\Plugins` |
+| `5_AR27_Skyrim_SE_Plugin_SexLab_0.1.0.zip` | Skyrim plugin: scenes for SexLab | `AR27\Games\Skyrim SE\Plugins` |
+| `6_AR27_Cyberpunk_2077_0.1.0.zip` | Cyberpunk 2077 | The `Cyberpunk 2077` folder goes into `AR27\Games` |
+| `7_AR27_Cyberpunk_2077_Plugin_NightCityNet_0.1.0.zip` | Cyberpunk plugin: scenes for NightCityNet | `AR27\Games\Cyberpunk 2077\Plugins` |
+| `8_AR27_Crimson_Desert_0.1.0.zip` | Crimson Desert | The `Crimson Desert` folder goes into `AR27\Games` |
+| `9_AR27_Conan_Exiles_0.1.0.zip` | Conan Exiles | The `Conan Exiles` folder goes into `AR27\Games` |
+| `10_AR27_The_Witcher_3_0.1.0.zip` | The Witcher 3 Remastered | The `The Witcher 3` folder goes into `AR27\Games` |
+| `AR27 Witcher 3 Remastered Photo Mode.zip` | The one mod every Witcher 3 photo mode pack needs (the script), with its own manual inside. The release copy has no expressions; the copy AR27 builds in `My mods` when you save a pack does. | Unzip and follow its `README` |
+| `11_AR27_Source_Code_0.1.0.zip` | The source code of everything above. Only for reading or building on AR27; to use it, take the zips above. | Unzip anywhere |
 
 Each `.sha256` file lets you check that a download arrived complete.
 
-> **Don't download "Source code (zip)" on the release page.** GitHub adds that by itself, and it only holds this page, not the program. Use `9_AR27_Source_Code_0.0.1.zip` if you want the source.
+SHA-256 of the 0.1.0 downloads:
+
+```
+14fc14f27761a940e2ff8784b6ffff4f44838e9b742f7e15a301d563a1b50363  1_AR27_Core_0.1.0.zip
+f0348107597e345906c826eebbd480725c89e2fcc31c4140bab0d6a46ba1bc70  2_AR27_Skyrim_SE_0.1.0.zip
+183c716e7c26bb9b63ba451bb5aa3b35aaec850920baf2cd51503585a6022051  3_AR27_Skyrim_SE_Plugin_Animation_Injector_0.1.0.zip
+5a831789595e367f2ffe723fc253df92dcb39564d34a736c4f78f1b0f5421585  4_AR27_Skyrim_SE_Plugin_Beast_Form_0.1.0.zip
+a6f9cda13e214404a97f530084acd483b38f3bea62597b30a00acb3003f3c51a  5_AR27_Skyrim_SE_Plugin_SexLab_0.1.0.zip
+4c50ed09d960862e1d41224185a7d717f3d62745b1696bc318979695e4bd7b47  6_AR27_Cyberpunk_2077_0.1.0.zip
+db867f60247fe20cf8283ec3f8656ff63863482d9deee7833337d1e96dfe0b62  7_AR27_Cyberpunk_2077_Plugin_NightCityNet_0.1.0.zip
+29c3a7d92a2acd1518dfb2f516fd8f4f41353d6059a4e9415baa18ae4cf37c57  8_AR27_Crimson_Desert_0.1.0.zip
+7ca8cf6870b66c0af9979b5d08a1dd6a259baa49dc7ffce480cc80d926be657d  9_AR27_Conan_Exiles_0.1.0.zip
+1e4aa982a2aeebf32504923e4d6b4b570bbb424139ba35bbb5003de7d3ed784c  10_AR27_The_Witcher_3_0.1.0.zip
+5a61cc598d192055f88b7cff4f717e7a96629865ad8ab77b0ba97e68fc4b03a3  AR27 Witcher 3 Remastered Photo Mode.zip
+de2d39e8433c301244b3a35f846f89ae8f94ced93837515eedd19e881f2b81d2  11_AR27_Source_Code_0.1.0.zip
+```
+
+> **Don't download "Source code (zip)" on the release page.** GitHub adds that by itself, and it only holds this page, not the program. Use `11_AR27_Source_Code_0.1.0.zip` if you want the source.
 
 ### Install in short
 
-1. **Unpack** `1_AR27_Core_0.0.1.zip` to a short folder, for example `D:\AR27`. Don't use OneDrive, Program Files or a deep folder: long paths break some files.
+1. **Unpack** `1_AR27_Core_0.1.0.zip` to a short folder, for example `D:\AR27`. Don't use OneDrive, Program Files or a deep folder: long paths break some files.
 2. **Double-click `install.bat`** and leave the window open until it says DONE. The installer finds your graphics card and sets up Python, PyTorch and the AI models. Nothing is installed on the rest of your PC: no admin rights, no Python, no Git.
 3. **The body tracker (SAM 3D Body)** is free, but Meta approves each person by hand on Hugging Face, which takes minutes to a day. The installer walks you through it and asks for a Hugging Face Read token. The token is used for that one download and is never saved.
 4. **The transitions model (optional)** is about 9 GB. You can add it later by running `install.bat` again.
